@@ -1,4 +1,4 @@
-from .controllers import sandwich
+from .controllers import resources
 from fastapi import Depends, FastAPI, HTTPException
 from sqlalchemy.orm import Session
 from fastapi.middleware.cors import CORSMiddleware
